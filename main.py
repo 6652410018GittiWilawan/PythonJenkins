@@ -1,0 +1,6 @@
+print('HelloWorld')
+print('Python programming is very easy')
+print('How are you?')
+print('I am fine')
+print('How do you do?')
+print('I am developer')
